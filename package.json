@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "description": "A compact text palette with a dockable workspace view.",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "author": "Jayden",
   "type": "module",
   "scripts": {
